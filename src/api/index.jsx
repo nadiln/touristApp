@@ -35,7 +35,7 @@ export default function apiClient(endpoint, method = 'GET', data = null, options
     return new Promise(async (resolve, reject) => {
         try {
             const config = {
-                url: endpoint+`&APPID=b206e7409418bfa7498cf6c27ab51183`,
+                url: endpoint+`{enter your app id}`,
                 method: method.toUpperCase(),
                 ...options
             };
